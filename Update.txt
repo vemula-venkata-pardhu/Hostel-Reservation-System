@@ -1,2 +1,2 @@
 The development completed
-Testing is in progress
+Testing is completed and the architecture is deployed
